@@ -22,6 +22,11 @@ Clone the repository:
 git clone https://github.com/yourusername/Hashing-tool.git
 cd Hashing-tool
 ```
+## Requirements
+
+* Python 3.x
+* `hashlib`
+* `termcolor`
 
 Install the required dependency:
 
@@ -134,9 +139,5 @@ rockyou.txt
 
 ---
 
-## Requirements
 
-* Python 3.x
-* `hashlib`
-* `termcolor`
 
